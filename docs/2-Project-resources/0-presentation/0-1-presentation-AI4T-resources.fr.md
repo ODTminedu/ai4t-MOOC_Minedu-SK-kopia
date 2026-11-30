@@ -3,7 +3,7 @@ názov: Prezentácia zdrojov AI4T
 popis: Dokumenty, zdroje a nástroje, ktoré prispeli k projektu
 ---
 # Prezentácia zdrojov AI4T
-Na tomto mieste nájdete dokumenty, zdroje a nástroje, ktoré prispeli k realizácii projektu od jeho koncepcie až po implementáciu v rámci experimentálnej fázy AI4T.
+Táto sekcia obsahuje doplnkové materiály pôvodného projektu AI4T. Nie sú povinnou súčasťou slovenskej verzie kurzu. Pri nástrojoch predstavených počas pôvodného overovania si pred použitím overte ich aktuálnu dostupnosť a podmienky.
 
 **Väčšina týchto zdrojov je v angličtine.** Sú rozdelené do troch častí:
 
