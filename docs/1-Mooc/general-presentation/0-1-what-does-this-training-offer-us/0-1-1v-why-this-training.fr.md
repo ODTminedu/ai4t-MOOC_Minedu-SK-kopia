@@ -19,7 +19,7 @@ typ: video
 
 
 # Rozhovor: Výzvy umelej inteligencie vo vzdelávaní
-V nasledujúcom videu francúzsky národný expert na digitálne vzdelávanie Alain Thillay predstavuje výzvy umelej inteligencie vo vzdelávaní. Okrem toho prezentuje aj ciele tohto školenia o využívaní AI vo vzdelávaní, určeného pre európskych učiteľov a riaditeľov škôl.
+V archívnom rozhovore Alain Thillay, jeden z iniciátorov projektu AI4T, približuje výzvy umelej inteligencie vo vzdelávaní a ciele pôvodného kurzu pre učiteľov a vedenie škôl.
 
 ## Predstavenie rečníka
 - Od októbra 2021 je Alain Thillay vyslaným národným expertom (VNE) v Európskej komisii, ktorého francúzske ministerstvo školstva vyslalo na oddelenie digitálneho vzdelávania Generálneho riaditeľstva pre vzdelávanie, mládež, šport a kultúru.  
