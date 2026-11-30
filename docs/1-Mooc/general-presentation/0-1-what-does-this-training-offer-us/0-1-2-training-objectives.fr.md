@@ -14,7 +14,7 @@ description: Zaradenie kurzu do európskeho rámca
     - Date: 2022-11-15
 
 
-# Čo je cieľom tohto kurzu
+# Čo je cieľom tohto kurzu?
 
 ## Čo Vám kurz prinesie?
 
