@@ -1,9 +1,9 @@
 ---
-title: Duolinguo for Schools
+title: Duolingo for Schools
 description: Nástroj použitý počas experimentu vo Francúzsku
 ---
 
-Konzorcium AI4T identifikovalo službu [Duolingo for Schools](https://schools.duolingo.com/) ako relevantný AI nástroj, s ktorým môžu učitelia v rámci projektu experimentovať.
+Konzorcium AI4T použilo [Duolingo for Schools](https://schools.duolingo.com/) ako príklad v pôvodnom projekte. Služba Duolingo for Schools sa skončí 31. júla 2027 (https://duolingoschools.zendesk.com/hc/en-us/articles/44824545841805-Important-information-regarding-Duolingo-for-Schools). 
 
 Ide o aplikáciu na učenie sa jazykov. Ako vzdelávací zdroj využívajúci technológie umelej inteligencie však otvára otázky, ktoré sú relevantné naprieč vyučovacími predmetmi.
 
