@@ -19,7 +19,7 @@ Slovenská verzia sprístupňuje online kurz AI4T na samostatné štúdium. Term
 
 Ak sa s umelou inteligenciou vo vzdelávaní ešte len zoznamujete, odporúčame prejsť moduly v poradí. Ak vás zaujíma konkrétna téma, môžete začať príslušným modulom. Pri štúdiu si môžete poznatky overiť v kvízoch a vyskúšať si ich na príkladoch a aktivitách z kurzu.
 
-Tu je grafické znázornenie vzdelávacej dráhy s využitím MOOC kurzu, ktorú účastníci absolvovali v o Francúzsku, Írsku, Taliansku, Luxembursku a Slovinsku. Zobrazené aktivity sa nevzťahujú na slovenskú verziu kurzu.“
+Tu je grafické znázornenie vzdelávacej dráhy s využitím MOOC kurzu, ktorú účastníci absolvovali v krajinách zapojených do programu Erasmus+. Zobrazené aktivity sa nevzťahujú na slovenskú verziu kurzu.“
 
 <figure>
   <img src="Images/AI4T-Training-pathway-fr.png" alt="AI4T total project duration"/>
