@@ -3,21 +3,6 @@ názov: ChatGPT a jazykové modely
 popis: Videá a zdroje o ChatGPT
 ---
 
-??? info "Metadáta
-- Id: EU.AI4T.O1.M3.3.2t
-- Názov: ChatGPT a jazykové modely
-- Typ: video
-- Popis: Zistite viac o generatívnych adversariálnych sieťach
-- Vec: Umelá inteligencia pre učiteľov a od učiteľov
-- Autori:
-- Alexandre, Torres-Leguet - Flowers - Inria
-- Clément, Romac - Flowers - Inria
-- Thomas, Carta - Flowers - Inria
-- Pierre-Yves, Oudeyer - Flowers - Inria
-- Licencia: CC BY 4.0
-- Dátum: 2024-05-21
-
-
 Za nástrojom ChatGPT a mnohými diskusiami, ktoré ho sprevádzajú, sa skrýva základná otázka, o čo ide v generatívnej umelej inteligencii. V neposlednom rade je toto zamyslenie podmienené aj tým, ako veľa rôznych dôsledkov môže mať tento nástroj pre vzdelávanie.
 
 ## 1 - Čo je to ChatGPT
