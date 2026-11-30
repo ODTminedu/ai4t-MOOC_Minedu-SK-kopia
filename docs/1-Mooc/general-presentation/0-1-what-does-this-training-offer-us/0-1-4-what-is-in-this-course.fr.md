@@ -35,7 +35,7 @@ Kurz je rozdelený do 4 modulov:
 - M3. Ako funguje umelá inteligencia?
 - M4. Umelá inteligencia v službách učiteľa?
 
-Celkové trvanie kurzu sa odhaduje na 2 až 3 hodiny v závislosti od toho, koľko času chcete venovať aktivitám a práci s doplnkovými materiálmi.
+Celkové trvanie kurzu sa odhaduje na 2 až 3 hodiny v závislosti od toho, koľko času chcete venovať aktivitám a práci s doplnkovými materiálmi. Čas potrebný na štúdium primárne závisí od toho, ktoré moduly, aktivity a doplnkové materiály si vyberiete.
 
 ## Typy obsahu
 
