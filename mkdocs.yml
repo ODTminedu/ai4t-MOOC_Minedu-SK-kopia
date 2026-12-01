@@ -59,11 +59,15 @@ extra:
     - name: Français
       link: ./fr/
       lang: fr
+    - name: Français
+      link: ./sk/
+      lang: sk
   # Liens vers des pages à afficher dans la page d'accueil (cards)
   parts:
     - title:
         en: "Mooc contents"
         fr: "Obsah MOOCu"
+        sk: "Obsah MOOCu"
         it: "Contenuti del Mooc"
         de: "Mooc-Inhalten"
         sl: "Mooc vsebina"
@@ -72,102 +76,119 @@ extra:
         - url:
             en: "1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
             fr: "fr/1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
+            sk: "sk/1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
             it: "it/1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
             de: "de/1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
             sl: "sl/1-Mooc/module-1-using-AI-and-Education/1-0-introduction/1-0-1-Presentation-module-1.html"
           img:
             en: "assets/Home-Mooc-Illustration-M1.jpg"
             fr: "assets/Home-Mooc-Illustration-M1.jpg"
+            sk: "assets/Home-Mooc-Illustration-M1.jpg"
             it: "assets/Home-Mooc-Illustration-M1.jpg"
             de: "assets/Home-Mooc-Illustration-M1.jpg"
             sl: "assets/Home-Mooc-Illustration-M1.jpg"
           title:
             en: "Using AI in education"
             fr: "Využitie AI vo vzdelávaní"
+            sk: "Využitie AI vo vzdelávaní"
             it: "Utilizzo dell'IA nell'istruzione"
             de: "Einsatz von KI in der Bildung"
             sl: "Uporaba UI v izobraževanju"
           desc:
             en: "Since AI is already in the classroom, find out what it can be used for, and the challenges involved."
             fr: "AI je už súčasťou vzdelávania. Zistite, na čo ju možno využívať a aké výzvy sú s jej používaním spojené."
+            sk: "AI je už súčasťou vzdelávania. Zistite, na čo ju možno využívať a aké výzvy sú s jej používaním spojené."
             it: "Dato che l'IA viene già utilizzata in classe, scoprite per cosa può essere utilizzata e quali sono le sfide."
             de: "ZDa KI bereits im Klassenzimmer eingesetzt wird, sollten Sie herausfinden, wofür sie eingesetzt werden kann und welche Herausforderungen es dabei gibt."
             sl: "Ker se umetna inteligenca v razredu že uporablja, ugotovite, za kaj jo je mogoče uporabiti in kakšni so izzivi."
         - url:
             en: "1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
             fr: "fr/1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
+            sk: "sk/1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
             it: "it/1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
             de: "de/1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
             sl: "sl/1-Mooc/module-2-what-is-meant-by-ai/2-0-introduction/2-0-1-Presentation.html"
           img:
             en: "assets/Home-Mooc-Illustration-M2.jpg"
             fr: "assets/Home-Mooc-Illustration-M2.jpg"
+            sk: "assets/Home-Mooc-Illustration-M2.jpg"
             it: "assets/Home-Mooc-Illustration-M2.jpg"
             de: "assets/Home-Mooc-Illustration-M2.jpg"
             sl: "assets/Home-Mooc-Illustration-M2.jpg"
           title:
             en: "What is meant by AI?"
             fr: "Čo je to AI?"
+            sk: "Čo je to AI?"
             it: "Cosa si intende per IA ?"
             de: "Was ist unter KI zu verstehen ?"
             sl: "Kaj pomeni UI ?"
           desc:
             en: "Find out what AI really is -foundations and limits- before exploring the various uses of AI technologies in education."
             fr: "Zistite, čo AI skutočne je, aké sú jej základy a obmedzenia, a následne preskúmajte rôzne možnosti využitia technológií AI vo vzdelávaní."
+            sk: "Zistite, čo AI skutočne je, aké sú jej základy a obmedzenia, a následne preskúmajte rôzne možnosti využitia technológií AI vo vzdelávaní."
             it: "Scoprite cos'è veramente l'IA - nozioni di base e limiti - prima di esplorare i vari usi delle tecnologie IA nell'istruzione."
             de: "Erfahren Sie, was KI wirklich ist - Grundlagen und Grenzen - bevor Sie die verschiedenen Einsatzmöglichkeiten von KI-Technologien im Bildungsbereich erkunden."
             sl: "Spoznajte, kaj je UI v resnici - temelje in omejitve -, nato pa raziščite različne načine uporabe tehnologij UI v izobraževanju."
         - url:
             en: "1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
             fr: "fr/1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
+            sk: "sk/1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
             it: "it/1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
             de: "de/1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
             sl: "sl/1-Mooc/module-3-how-does-AI-work/3-0-introduction/3-0-1-presentation.html"
           img:
             en: "assets/Home-Mooc-Illustration-M3.jpg"
             fr: "assets/Home-Mooc-Illustration-M3.jpg"
+            sk: "assets/Home-Mooc-Illustration-M3.jpg"
             it: "assets/Home-Mooc-Illustration-M3.jpg"
             de: "assets/Home-Mooc-Illustration-M3.jpg"
             sl: "assets/Home-Mooc-Illustration-M3.jpg"
           title:
             en: "How does AI work?"
             fr: "Ako funguje AI?"
+            sk: "Ako funguje AI?"
             it: "Come funziona l'IA ?"
             de: "Wie funktioniert KI ?"
             sl: "Kako deluje UI ?"
           desc:
             en: "Explore the different types of AI, including machine learning and neural networks, to grasp what is at stake with data in AI."
             fr: "Preskúmajte rôzne druhy AI vrátane strojového učenia a neurónových sietí a pochopte, akú úlohu zohrávajú údaje v systémoch AI."
+            sk: "Preskúmajte rôzne druhy AI vrátane strojového učenia a neurónových sietí a pochopte, akú úlohu zohrávajú údaje v systémoch AI."
             it: "Esplorare i diversi tipi di IA, tra cui l'apprendimento automatico e le reti neurali, per capire cosa c'è in gioco con i dati nell'IA."
             de: "Erforschen Sie verschiedene Arten von KI, darunter maschinelles Lernen und neuronale Netze, um zu verstehen, was es mit Daten in der KI auf sich hat."
             sl: "Raziščite različne vrste UI, vključno s strojnim učenjem in nevronskimi mrežami, da bi razumeli, kaj je povezano s podatki v umetni inteligenci."
         - url:
             en: "1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
             fr: "fr/1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
+            sk: "sk/1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
             it: "it/1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
             de: "de/1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
             sl: "sl/1-Mooc/module-4-AI-at-our-service-as-teachers/4-0-introduction/4-0-1-Presentation.html"
           img:
             en: "assets/Home-Mooc-Illustration-M4.jpg"
             fr: "assets/Home-Mooc-Illustration-M4.jpg"
+            sk: "assets/Home-Mooc-Illustration-M4.jpg"
             it: "assets/Home-Mooc-Illustration-M4.jpg"
             de: "assets/Home-Mooc-Illustration-M4.jpg"
             sl: "assets/Home-Mooc-Illustration-M4.jpg"
           title:
             en: "AI at our service as teachers?"
             fr: "AI v službách učiteľa?"
+            sk: "AI v službách učiteľa?"
             it: "AI al nostro servizio come insegnanti ?"
             de: "KI in unserem Dienst als Lehrer ?"
             sl: "UI v službi učiteljev ?"
           desc:
             en: "Make informed use of AI tools in education, having identified the potential risks associatedwith their use."
             fr: "Naučte sa využívať nástroje AI vo vzdelávaní informovaným a zodpovedným spôsobom a rozpoznávať potenciálne riziká spojené s ich používaním."
+            sk: "Naučte sa využívať nástroje AI vo vzdelávaní informovaným a zodpovedným spôsobom a rozpoznávať potenciálne riziká spojené s ich používaním."
             it: "Utilizzare con cognizione di causa gli strumenti di IA nel campo dell'istruzione, dopo aver identificato i rischi potenziali del loro utilizzo."
             de: "Informierter Einsatz von KI-Tools im Bildungsbereich nach Ermittlung der potenziellen Risiken ihres Einsatzes."
             sl: "ozaveščena uporaba orodij UI v izobraževanju po opredelitvi morebitnih tveganj, povezanih z njihovo uporabo."
     - title:
         en: "Mooc Activities"
         fr: "Aktivity MOOCu"
+        sk: "Aktivity MOOCu"
         it: "Attività di Mooc"
         de: "Mooc Aktivitäten"
         sl: "Dejavnosti Mooc"
@@ -176,30 +197,35 @@ extra:
         - url:
             en: "1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-EN/2-2-4-Origin-of-AI-innovations-EN.html"
             fr: "fr/1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-FR/2-2-4-Origin-of-AI-innovations-FR.html"
+            sk: "sk/1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-SK/2-2-4-Origin-of-AI-innovations-SK.html"
             it: "it/1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-IT/2-2-4-Origin-of-AI-innovations-IT.html"
             de: "de/1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-DE/2-2-4-Origin-of-AI-innovations-DE.html"
             sl: "sl/1-Mooc/module-2-what-is-meant-by-ai/2-2-what-is-artificial-intelligence-actually/2-2-4-Activity-Discover-AI-innovations-SI/2-2-4-Origin-of-AI-innovations-SI.html"
           img:
             en: "assets/Home-Timeline-2023.png"
             fr: "assets/Home-Timeline-2023.png"
+            sk: "assets/Home-Timeline-2023.png"
             it: "assets/Home-Timeline-2023.png"
             de: "assets/Home-Timeline-2023.png"
             sl: "assets/Home-Timeline-2023.png"
           title:
             en: "AI Historical Timeline"
             fr: "História AI"
+            sk: "História AI"
             it: "Cronologia storica dell'IA"
             de: "AI Historischer Zeitstrahl"
             sl: "Zgodovinska časovnica umetne inteligence"
           desc:
             en: "Milestones of AI developments from the first concept of a programmable machine by Ada Lovelace in 1837 to the most recent advances."
             fr: "Spoznajte významné míľniky vo vývoji AI, od prvého konceptu programovateľného stroja Ady Lovelace z roku 1837 až po najnovší pokrok v oblasti AI."
+            sk: "Spoznajte významné míľniky vo vývoji AI, od prvého konceptu programovateľného stroja Ady Lovelace z roku 1837 až po najnovší pokrok v oblasti AI."
             it: "Pietre miliari dello sviluppo dell'IA, dal primo concetto di macchina programmabile di Ada Lovelace nel 1837 ai progressi più recenti."
             de: "Meilensteine der KI-Entwicklung vom ersten Konzept einer programmierbaren Maschine von Ada Lovelace im Jahr 1837 bis zu den jüngsten Fortschritten."
             sl: "Mejniki razvoja umetne inteligence od prvega koncepta programirljivega stroja Ade Lovelace leta 1837 do najnovejših dosežkov."
         - url:
             en: "https://pixees.fr/classcodeiai/app/tuto1/?lang=en"
             fr: "https://pixees.fr/classcodeiai/app/tuto1/"
+            sk: "https://pixees.fr/classcodeiai/app/tuto1/?lang=sk"
             it: "https://pixees.fr/classcodeiai/app/tuto1/?lang=it"
             de: "https://pixees.fr/classcodeiai/app/tuto1/?lang=de"
             sl: "https://pixees.fr/classcodeiai/app/tuto1/?lang=sl"
@@ -207,18 +233,21 @@ extra:
           title:
             en: "Tutorial 1 - Did you say IA?"
             fr: "Tutoriál 1 - Povedali ste AI?"
+            sk: "Tutoriál 1 - Povedali ste AI?"
             it: "Tutorial 1 - Ha detto IA ?"
             de: "Anleitung 1 - Haben sir KI gesagt ?"
             sl: "Učno gradivo 1 -  Did you say IA? "
           desc:
             en: "Train a program to recognize cats and dogs and find out that programs can be trained, but also fooled!"
             fr: "Natrénujte program na rozpoznávanie mačiek a psov a zistite, že programy sa dokážu učiť, ale možno ich aj oklamať!"
+            sk: "Natrénujte program na rozpoznávanie mačiek a psov a zistite, že programy sa dokážu učiť, ale možno ich aj oklamať!"
             it: "Addestrare un programma a riconoscere cani e gatti e scoprire che i programmi possono essere addestrati, ma anche ingannati!"
             de: "Trainieren Sie ein Programm, um Katzen und Hunde zu erkennen, und finden Sie heraus, dass Programme trainiert, aber auch getäuscht werden können!"
             sl: "Usposobite program za prepoznavanje mačk in psov ter ugotovite, da je programe mogoče usposobiti, a tudi prevarati!"
         - url:
             en: "https://pixees.fr/classcodeiai/app/tuto2/?lang=en"
             fr: "https://pixees.fr/classcodeiai/app/tuto2/"
+            sk: "https://pixees.fr/classcodeiai/app/tuto2/?lang=sk"
             it: "https://pixees.fr/classcodeiai/app/tuto2/?lang=it"
             de: "https://pixees.fr/classcodeiai/app/tuto2?lang=de"
             sl: "https://pixees.fr/classcodeiai/app/tuto2/?lang=si"
@@ -226,18 +255,21 @@ extra:
           title:
             en: "Tutorial 2 - Boosted with AI?"
             fr: "Tutoriál 2 - Posilnené AI?"
+            sk: "Tutoriál 2 - Posilnené AI?"
             it: "Tutorial 2 - Potenziato con IA ?"
             de: "Anleitung 2 - Boosted durch KI ?"
             sl: "Učno gradivo 2 -Boosted with AI ?"
           desc:
             en: "Understand how machine learning and program training work by correctly preparing a data set.."
             fr: "Pochopte, ako funguje strojové učenie a trénovanie programov, prostredníctvom správnej prípravy súboru údajov"
+            sk: "Pochopte, ako funguje strojové učenie a trénovanie programov, prostredníctvom správnej prípravy súboru údajov"
             it: "Capire come funziona l'apprendimento automatico e l'addestramento dei programmi preparando correttamente il set di dati."
             de: "Verstehen Sie, wie maschinelles Lernen und Programmtraining funktionieren, indem Sie den Datensatz richtig vorbereiten."
             sl: "Razumite, kako delujeta strojno učenje in usposabljanje programov, tako da pravilno pripravite nabor podatkov."
         - url:
             en: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=en"
             fr: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/"
+            sk: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=sk"
             it: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=it"
             de: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=de"
             sl: "https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=sl"
@@ -245,12 +277,14 @@ extra:
           title:
             en: "Tutorial 3 - Detecting AI: AI or human?"
             fr: "Tutoriál 3 - Človek alebo AI?"
+            sk: "Tutoriál 3 - Človek alebo AI?"
             it: "Tutorial 3 - Rilevare l'IA: IA o umano ?"
             de: "Anleitung 3 - Erkennen von KI : KI oder Mensch ?"
             sl: "Učno gradivo 3 - Odkrivanje Umetne Inteligence: Umetna Inteligenca ali Človek ?"
           desc:
             en: "Identifying whether an image is real or produced by an AI -  an experimental activity to understand GANs (Generative Adversarial Networks)."
             fr: "Dokážete rozpoznať, či je obrázok skutočný alebo ho vytvorila AI? Experimentálna aktivita vám pomôže pochopiť fungovanie GAN, teda generatívnych adversariálnych sietí"
+            sk: "Dokážete rozpoznať, či je obrázok skutočný alebo ho vytvorila AI? Experimentálna aktivita vám pomôže pochopiť fungovanie GAN, teda generatívnych adversariálnych sietí"
             it: "Identificare se un'immagine è reale o prodotta da un'IA - un'attività sperimentale per comprendere le GAN (Generative Adversarial Networks)."
             de: "Erkennen, ob ein Bild echt ist oder von einer KI erzeugt wurde - ein Experiment zum Verständnis von GANs (Generative Adversarial Networks)."
             sl: "Ugotavljanje, ali je slika resnična ali jo je ustvarila umetna inteligenca - eksperimentalna dejavnost za razumevanje GAN (Generative Adversarial Networks)."
@@ -259,12 +293,14 @@ extra:
     "See":
       en: "See"
       fr: "Zobraziť"
+      sk: "Zobraziť"
       it: "Vedi"
       de: "Sehen"
       sl: "Oglejte si"
     "See all":
       en: "See all"
       fr: "Zobraziť všetko"
+      sk: "Zobraziť všetko"
       it: "Vedi tutti"
       de: "Alle sehen"
       sl: "Oglejte si vse"
@@ -285,6 +321,9 @@ plugins:
         fr:
           name: Français
           site_name: "Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní"
+        sk:
+          name: Slovenčina
+          site_name: "Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní"
         it:
           name: Italiano
           site_name: "Intelligenza artificiale per e dagli insegnanti"
@@ -297,6 +336,51 @@ plugins:
       # Traductions manquantes dans la navigation
       nav_translations:
         fr:
+          "Home": "Domov"
+          "About": "O projekte"
+          "Explore and support the use of AI in education": "Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní"
+          "Mooc": "Mooc"
+          "General Presentation": "Všeobecné predstavenie"
+          "0.1 What does this training offer us?": "0.1 Čo nám toto vzdelávanie ponúka?"
+          "0.2 Conditions of use": "0.2 Podmienky používania"
+          "0.3 Context of the experimentation": "0.3 Kontext experimentu"
+          "0.4 Credits": "0.4 Partneri a financovanie"
+          "M1. Using AI in education": "M1. Využitie AI vo vzdelávaní"
+          "1.0 Introduction": "1.0 Úvod"
+          "1.1 Are teachers really concerned by AI": "1.1 Týka sa AI skutočne učiteľov?"
+          "1.2 Let's focus on your own AI tools": "1.2 Zamerajte sa na svoje vlastné AI nástroje"
+          "1.3 AI challenges and competencies for education": "1.3 Výzvy a kompetencie v oblasti AI vo vzdelávaní"
+          "M2. What is meant by AI?": "M2. Čo je to AI?"
+          "2.0 Introduction": "2.0 Úvod"
+          "2.1 How to define AI?": "2.1 Aká je definícia AI?"
+          "2.2 What is Artificial Intelligence actually?": "2.2 Čo vlastne je AI?"
+          "2.3 Let's test our first program": "2.3 Poďme otestovať náš prvý program"
+          "M3. How does AI work?": "M3. Ako funguje AI?"
+          "3.0 Introduction": "3.0 Úvod"
+          "3.1 AI in all its Forms": "3.1 AI vo všetkých podobách"
+          "3.2 Let's Play with the Data": "3.2 Pohrajme sa s údajmi"
+          "3.3 Of Machine Learning & Data": "3.3 Strojové učenie a údaje"
+          "M4. AI at our service as teachers?": "M4. AI v službách učiteľa?"
+          "4.0 Introduction": "4.0 Úvod"
+          "4.1 What place for teachers?": "4.1 Aké je miesto učiteľov?"
+          "4.2 Imagine teaching with AI": "4.2 Predstavte si vyučovanie s AI"
+          "4.3 Artificial Intelligence at our Service?": "4.3 AI v službách učiteľa?"
+          "Conclusion": "Záver"
+          "Build Your Own Training": "Vytvorte si vlastný kurz"
+          "Step 1": "Krok 1"
+          "Step 2": "Krok 2"
+          "Step 3": "Krok 3"
+          "AI4T Resources": "Zdroje AI4T"
+          "Presentation": "Predstavenie"
+          "AI and Education Tools": "Nástroje AI a vzdelávanie"
+          "Mooc and Online Resources": "Mooc a online zdroje"
+          "Reports and Guidelines": "Správy a usmernenia"
+          "General bibliography & Authors presentation": "Bibliografia a autori"
+          "Webinars on the FUN Mooc Platform": "Webináre na platforme FUN MOOC"
+          "Using AI in Education": "Využitie AI vo vzdelávaní"
+          "Integrating AI tools in the classroom": "Využívanie nástrojov AI vo vyučovaní"
+
+        sk:
           "Home": "Domov"
           "About": "O projekte"
           "Explore and support the use of AI in education": "Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní"
