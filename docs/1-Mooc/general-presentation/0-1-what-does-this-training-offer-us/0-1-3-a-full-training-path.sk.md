@@ -22,7 +22,7 @@ Ak sa s umelou inteligenciou vo vzdelávaní ešte len zoznamujete, odporúčame
 Tu je grafické znázornenie vzdelávacej dráhy s využitím MOOC kurzu, ktorú účastníci absolvovali v krajinách zapojených do programu Erasmus+. Zobrazené aktivity sa nevzťahujú na slovenskú verziu kurzu.“
 
 <figure>
-  <img src="Images/AI4T-Training-pathway-fr.png" alt="AI4T total project duration"/>
+  <img src="Images/AI4T-Training-pathway-sk.png" alt="AI4T total project duration"/>
 </figure>
 
 Vitajte v MOOC kurze!
