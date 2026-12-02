@@ -20,14 +20,7 @@ contributor:  Nicolas, Rougier - Inria
 Umelá inteligencia je dnes prítomná v mnohých technológiách, ktoré používame na každodennej báze: v našich počítačoch, mobilných telefónoch, hodinkách či reproduktoroch. Je dokonca prítomná aj v našich vyhľadávačoch, na sociálnych sieťach, v mnohých aplikáciách a videohrách.  
 Vedná disciplína umelej inteligencie však existuje už dlhé desaťročia. Za výskumný odbor totiž bola oficiálne uznaná už v roku 1956.
 
-Nasledujúca časová os predstavuje hlavné etapy vývoja umelej inteligencie, od prvého konceptu programovateľného stroja Ady Lovelace z roku 1837 až po najnovšie vedecké pokroky v oblasti hlbokého učenia, ktoré sa uplatňuje napríklad v aplikáciách na rozpoznávanie obrazu.
-
-**Aké sú hlavné vedecké míľniky v oblasti umelej inteligencie?**
-Kliknutím na nasledujúci obrázok sa o jednotlivých vedeckých míľnikoch dozviete viac.
-
-**Poznámka**:
-*Táto aktivita je umiestnená na externej platforme Genial.ly.
-Na zobrazenie a dokončenie aktivity nie je potrebné prijímať súbory cookie.*
+**Pozrite si časovú os a oboznámte sa s vybranými míľnikmi vo vývoji umelej inteligencie**. Všimnite si, že vývoj AI neprebiehal rovnomerne. Obdobia veľkých očakávaní a rýchleho technologického pokroku sa striedali s obdobiami sklamania a útlmu označované ako „zimy umelej inteligencie“. Mnohé technológie, ktoré dnes vnímame ako nové, pritom nadväzujú na myšlienky a výskum staré niekoľko desaťročí.
 
 
 <a href="https://view.genial.ly/64e486d0efc8e200198a554b" target="_blank">
