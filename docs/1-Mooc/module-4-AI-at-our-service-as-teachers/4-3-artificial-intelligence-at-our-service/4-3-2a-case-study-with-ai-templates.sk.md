@@ -47,7 +47,7 @@ Poznámka: Toto sú „oficiálne“ stránky spoločnosti. Niektoré zaujímav�
 *Otvorte vyplnenú šablónu z januára 2023 a prečítajte si aktuálne oznámenie Duolingo. V šablóne nájdite pasáž o vytváraní žiackych účtov. Napíšte, ako by ste ju upravili, keď sa žiaci do existujúcej triedy pripájajú cez vlastné účty. Uveďte aj jednu otázku o ochrane údajov, na ktorú oznámenie neodpovedá. Stačia dve až tri vety.*
 <a href="Documents/AI4T-Template-Ready-to-use-sk.pdf" target="_blank">
 <figure>
-  <img src="Images/Ready-To-Use-AI-Template-SK.jpg" alt="Hotový model na charakterizáciu umelej inteligencie"/>
+  <img src="Images/Ready-To-Use-AI-Template-SK.png" alt="Hotový model na charakterizáciu umelej inteligencie"/>
 </figure></a>
 
 ## Vyplnená šablóna: stav z januára 2023
@@ -56,7 +56,7 @@ Prípadová štúdia zachytáva stav z januára 2023. Postup vytvárania žiacky
 
 <a href="Documents/AI4T-Template-Case-study-Duolingo-sk.pdf" target="_blank">
 <figure>
-  <img src="Images/Template-Duolingo-for-School-SK.jpg" alt="Vyplnená šablóna AI funkcií služby Duolingo for Schools"/>
+  <img src="Images/Template-Duolingo-for-School-SK.png" alt="Vyplnená šablóna AI funkcií služby Duolingo for Schools"/>
 </figure></a>
 
 ```
