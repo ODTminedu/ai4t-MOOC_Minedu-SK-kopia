@@ -1,6 +1,6 @@
 ---
 title: "2.2.4 Aktivita: Pôvod AI technológií"
-description: "Pôvod troch využití umelej inteligencie: prirodzené rozhrania, rozpoznávanie obrazu a autonómne auto."
+description: "Pôvod troch využití umelej inteligencie: prirodzená interakcia, rozpoznávanie obrazu a autonómne vozidlo."
 contributor:  Nicolas, Rougier -  Inria
               Daniela, Hau - SCRIPT / MENJE
               Claude, Reuters - SCRIPT / MENJE
@@ -10,7 +10,7 @@ type: aktivita
     - Id: EU.AI4T.O1.M2.2.4a
     - Title: 2.2.4 Aktivita: Pôvod AI technológií
     - Type: aktivita
-    - Description: Pôvod troch využití umelej inteligencie: prirodzené rozhrania, rozpoznávanie obrazu a autonómne auto.
+    - Description: Pôvod troch využití umelej inteligencie: prirodzená interakcia, rozpoznávanie obrazu a autonómne vozidlo.
     - Subject: Umelá inteligencia pre učiteľov a pre učiteľov
     - Authors:
         - AI4T 
@@ -22,11 +22,11 @@ type: aktivita
 
 # Aktivita: Pôvod troch AI technológií
 
-## Prirodzené rozhrania, rozpoznávanie obrazu a autonómne vozidlá
+## Prirodzená interakcia, rozpoznávanie obrazu a autonómne vozidlá
 
-Prirodzené rozhrania, rozpoznávanie obrazu a autonómne vozidlá sú tri technológie, ktoré sa bežne uvádzajú ako príklady využitia AI:
+Prirodzená interakcia, rozpoznávanie obrazu a autonómne vozidlá sú tri technológie, ktoré sa bežne uvádzajú ako príklady využitia AI:
 
-- Prirodzené používateľské rozhrania (NUI, z angl. _Natural User Interface_) sú založené na technikách komunikácie a spracovania prirodzeného jazyka (NLP), ktoré sa používajú na rozpoznávanie a tvorbu reči, četboty, hlasových asistentov, automatické zhŕňanie textov, extrakciu termínov, strojový preklad atď.
+- Prirodzené interakcie sú založené na technikách komunikácie a spracovania prirodzeného jazyka (NLP), ktoré sa používajú na rozpoznávanie a tvorbu reči, četboty, hlasových asistentov, automatické zhŕňanie textov, extrakciu termínov, strojový preklad atď.
 
 - Aplikácie na rozpoznávanie obrazu sú založené na technikách počítačového videnia, ktoré sa používajú na rozpoznávanie tvárí, vizuálnu diagnostiku, rozpoznávanie rukou písaného textu atď.
 
@@ -34,11 +34,33 @@ Prirodzené rozhrania, rozpoznávanie obrazu a autonómne vozidlá sú tri techn
 
 ### Odkiaľ pochádzajú?
 
-V nasledujúcej aktivite prepojíte určité vedecké pokroky s AI technológiami, ktoré by sa dali využívať vo vzdelávaní (prirodzené používateľské rozhrania a rozpoznávanie obrazu). Autonómne vozidlá budú prezentované ako príklad toho, čo ešte od umelej inteligencie očakáva.
+Pozrite sa na nasledujúcu časovú os a preskúmajte vybrané míľniky vo vývoji umelej inteligencie. Zamerajte sa na to, ktoré vedecké a technologické pokroky prispeli k dnešným možnostiam využitia AI. 
 
-**Chcete sa tejto trojici AI technológií dozvedieť viac?**
-Kliknite na nasledujúci obrázok a postupujte podľa pokynov.
+**Ktoré míľniky prispeli k rozvoju prirodzenej interakcie?** 
+**Ktoré míľniky prispeli k rozvoju aplikácií na rozpoznávanie obrazu?** 
+**Ktoré míľniky prispeli k vývoju autonómnych vozidiel?**
+
+Správne odpovede nájdete pod obrázkom:
 
 <a href="2-2-4-Activity-Discover-AI-innovations-EN/2-2-4-Origin-of-AI-innovations-EN.html" target="_blank"><figure>
   <img src="Images/AI-historical-timeline-SK.png" alt="Obrázok dejín AI" />
 </figure></a>
+
+Správne odpovede: 
+**Prirodzená interakcia**
+- 1953 – Vznik Cambridge Language Research Unit 
+- 1954 – Ukážka strojového prekladu: experiment Georgetown–IBM 
+- 1965 – Prvý psychoterapeutický chatbot (ELIZA) 
+- 1986 – Počítač získava hlas (NETtalk) 
+- 2013 – Technika spracovania prirodzeného jazyka (Word2Vec) 
+
+**Rozpoznávanie obrazu**
+- 1966 – Prvý univerzálny mobilný robot (Shakey) 
+- 2009 – Rozsiahla hierarchická databáza obrázkov (ImageNet) 
+- 2012 – Hlboké učenie v rozpoznávaní obrazu (AlexNet) 
+- 2015 – Počítačové videnie prekonáva schopnosti človeka pri rozpoznávaní obrazu 
+
+**Autonómne vozidlá**
+- 1986 – Prvé vozidlá riadené počítačom (Navlab) 
+- 2015 – Oznámenie plne autonómnych vozidiel
+- 
