@@ -25,4 +25,4 @@ Kliknite na nasledujúci obrázok
   <img src="Images/VisuelQUIZAbitofHistory-SK.png" alt="Ilustrácia na prístup ku kvízu o dejinách AI"/>  
 </figure>
 
-<center><iframe width="818" height="404" src="2-2-3-Activity-A-bit-of-history/2-2-3-activity-quiz-AI-history.html" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="818" height="404" src="2-2-3-Activity-A-bit-of-history/2-2-3-activity-quiz-AI-history-sk.html" frameborder="0" allowfullscreen></iframe></center>

@@ -60,7 +60,8 @@ Prípadová štúdia zachytáva stav z januára 2023. Postup vytvárania žiacky
 </figure></a>
 
 ```
-**Poznámka**: Verzia šablóny, ktorú tu prezentujeme, je z januára 2023, teda z dátumu začiatku experimentálnej fázy projektu.
+**Poznámka**: Verzia šablóny, ktorú tu prezentujeme, je z januára 2023,
+teda z dátumu začiatku experimentálnej fázy projektu.
 ```
 
 [^1]: [Prezentácia Duolingo pre školy](https://blog.duolingo.com/duolingo-for-schools/)
