@@ -22,7 +22,7 @@ type: aktivita
 Kliknite na nasledujúci obrázok
 
 <figure> 
-  <img src="Images/VisuelQUIZAbitofHistory-SK.jpg" alt="Ilustrácia na prístup ku kvízu o dejinách AI"/>  
+  <img src="Images/VisuelQUIZAbitofHistory-SK.png" alt="Ilustrácia na prístup ku kvízu o dejinách AI"/>  
 </figure>
 
 <center><iframe width="818" height="404" src="2-2-3-Activity-A-bit-of-history/2-2-3-activity-quiz-AI-history.html" frameborder="0" allowfullscreen></iframe></center>

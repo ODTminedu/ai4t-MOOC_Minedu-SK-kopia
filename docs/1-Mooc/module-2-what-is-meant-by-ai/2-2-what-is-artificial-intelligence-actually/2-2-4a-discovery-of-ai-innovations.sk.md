@@ -42,7 +42,7 @@ Pozrite sa na nasledujúcu časovú os a preskúmajte vybrané míľniky vo výv
 
 Správne odpovede nájdete pod obrázkom:
 
-<a href="2-2-4-Activity-Discover-AI-innovations-EN/2-2-4-Origin-of-AI-innovations-EN.html" target="_blank"><figure>
+<a href="Images/AI-historical-timeline-SK.png" target="_blank"><figure>
   <img src="Images/AI-historical-timeline-SK.png" alt="Obrázok dejín AI" />
 </figure></a>
 

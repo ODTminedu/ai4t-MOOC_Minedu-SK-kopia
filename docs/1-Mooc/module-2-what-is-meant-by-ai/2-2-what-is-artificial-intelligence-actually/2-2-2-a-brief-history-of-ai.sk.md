@@ -23,7 +23,7 @@ Vedná disciplína umelej inteligencie však existuje už dlhé desaťročia. Za
 **Pozrite si časovú os a oboznámte sa s vybranými míľnikmi vo vývoji umelej inteligencie**. Všimnite si, že vývoj AI neprebiehal rovnomerne. Obdobia veľkých očakávaní a rýchleho technologického pokroku sa striedali s obdobiami sklamania a útlmu označované ako „zimy umelej inteligencie“. Mnohé technológie, ktoré dnes vnímame ako nové, pritom nadväzujú na myšlienky a výskum staré niekoľko desaťročí.
 
 
-<a href="https://view.genial.ly/64e486d0efc8e200198a554b" target="_blank">
+<a href="Images/AI-historical-timeline-SK.png" target="_blank">
 <figure>
   <img src="Images/AI-historical-timeline-SK.png" alt="Ilustrácia histórie umelej inteligencie"/>
 </figure></a>

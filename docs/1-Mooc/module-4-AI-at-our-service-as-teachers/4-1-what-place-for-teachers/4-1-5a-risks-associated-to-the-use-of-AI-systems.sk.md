@@ -22,7 +22,7 @@ Priraďte tieto požiadavky k ich definíciám.
 **Spustenie aktivity**  
 Kliknite na nasledujúci obrázok
 
-<figure><img src="Images/VisuelQUIZThe7keyrequirementsfortrustworthyAI-SK.jpg" alt="Ilustrácia k aktivite zameranú na rozhodovanie s pomocou AI"/>  
+<figure><img src="Images/VisuelQUIZThe7keyrequirementsfortrustworthyAI-SK.png" alt="Ilustrácia k aktivite zameranú na rozhodovanie s pomocou AI"/>  
 </figure>
 
 <center><iframe width="960" height="600" src="4-1-5a-risks-associated-to-the-use-of-AI-systems/4-1-5a-making-decision-with-AI-sk.html" frameborder="0" allowfullscreen></iframe></center>

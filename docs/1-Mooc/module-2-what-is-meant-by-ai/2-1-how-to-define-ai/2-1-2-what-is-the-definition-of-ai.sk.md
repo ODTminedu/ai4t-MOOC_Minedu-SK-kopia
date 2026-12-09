@@ -45,7 +45,7 @@ Umelá inteligencia je vednou disciplínou, ktorá zahŕňa niekoľko podoblast�
 - robotika (ktorá zahŕňa riadenie, vnímanie, senzory a aktuátory, ako aj integráciu všetkých ostatných techník do kyberneticko-fyzikálnych systémov).
 
 <figure>
-  <img src="Images/AI-sub-disciplines-SK.jpg" />
+  <img src="Images/AI-sub-disciplines-SK.png" />
   <figcaption> Zjednodušený prehľad pododborov umelej inteligencie a ich vzťahov. Strojové učenie aj uvažovanie zahŕňajú množstvo ďalších techník a robotika zahŕňa techniky, ktoré nie sú súčasťou AI. Umelá inteligencia ako celok patrí pod odbor informatiky. Zdroj: Vysoká expertná skupina Európskej komisie pre umelú inteligenciu</figcaption>
 </figure>
 

@@ -22,7 +22,7 @@ Krátka aktivita na zhodnotenie symbolickej umelej inteligencie a toho, čo dok�
 Kliknite na nasledujúci obrázok.
 
 <figure>
-  <img src="Images/VisuelQUIZSymbolicAI-SK.jpg" alt="Symbolická umelá inteligencia"/>  
+  <img src="Images/VisuelQUIZSymbolicAI-SK.png" alt="Symbolická umelá inteligencia"/>  
 </figure>
 
 <center><iframe width="818" height="404" src="3-1-5a-activity-what-type-of-ai/3-1-5a-Symbolic-AI-sk.html" frameborder="0" allowfullscreen></iframe></center>

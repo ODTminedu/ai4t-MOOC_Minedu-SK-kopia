@@ -44,7 +44,7 @@ Niektoré techniky umelej inteligencie vedú k predpovediam, ktoré sa interpre
 Na opačnom konci spektra vysvetliteľnosti sa nachádza hlboké učenie, ktoré môže byť oveľa náročnejšie na vysvetlenie, ale jeho výstupy môžu byť oveľa významnejšie ako tie, ktoré vytvorila umelá inteligencia s dobrou vysvetliteľnosťou.
 
 <figure>
-  <img src="Images/AI-mecanisms-and-interpretability-HQ-SK.jpg" alt="Representation of AI mechanisms and interpretability." />
+  <img src="Images/AI-mecanisms-and-interpretability-HQ-SK.png" alt="Representation of AI mechanisms and interpretability." />
   <figcaption>Obrázok č. 1: Mechanizmy umelej inteligencie a interpretovateľnosť.
  Prevzaté z MOOC IAI / Ikram Chraibi Kaadoud - CC.BY.SA 2.0.</figcaption>
 </figure>
@@ -56,7 +56,7 @@ Nástroje so slabou interpretovateľnosťou tak môžu pri rozhodovaní poskytov
 Nasledujúci graf spája použitú technológiu, jej komplexnosť a strategický výsledok.
 
 <figure>
-  <img src="Images/Data-analysis-uses-from-description-to-prescription-HQ-SK.jpg" alt="Reprezentácia využití dátovej analýzy: od deskriptívnych po preskriptívne" />
+  <img src="Images/Data-analysis-uses-from-description-to-prescription-HQ-SK.png" alt="Reprezentácia využití dátovej analýzy: od deskriptívnych po preskriptívne" />
 </figure>
 
 Obrázok č. 2: Klasifikácia využití dátovej analýzy: od deskriptívnych k preskriptívnym (prevzaté z videa „Learning Analytics“ v tomto kurze).[^3]

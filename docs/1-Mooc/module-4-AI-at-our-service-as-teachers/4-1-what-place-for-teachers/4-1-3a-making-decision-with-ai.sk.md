@@ -22,7 +22,7 @@ Táto krátka aktivita sa vracia ku klasifikácii 3 stupňov zapojenia AI do r
 *Kliknite na nasledujúci obrázok*
 
 <figure>
-  <img src="Images/VisuelQUIZTypologyofAIinvolveddecisionmaking-SK.jpg" alt="Ilustrácia k aktivite o rozhodovaní s AI vo vzdelávaní"/>  
+  <img src="Images/VisuelQUIZTypologyofAIinvolveddecisionmaking-SK.png" alt="Ilustrácia k aktivite o rozhodovaní s AI vo vzdelávaní"/>  
 </figure>
 
 <center><iframe width="818" height="404" src="4-1-3a-activity-making-decision-with-ai/4-1-3a-decision-making-and-education-sk.html" frameborder="0" allowfullscreen></iframe></center>

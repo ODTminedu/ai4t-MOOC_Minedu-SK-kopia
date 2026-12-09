@@ -23,7 +23,7 @@ Obrázok: Taxonómia umelej inteligencie - vedecké oblasti a podoblasti AI (pod
 
 Pozrime sa, ktoré techniky umelej inteligencie sa využívajú v aplikáciách zameraných na vzdelávanie pomocou AI, ktoré definovali Holmes a kol. v roku 2019[^2].
 <figure>
-  <img src="Images/AIED-Holmes-systems-SK.png" alt="Obrázok s AI vzdelávacími systémami"/>
+  <img src="Images/AIED-Holmes-systems-sk.png" alt="Obrázok s AI vzdelávacími systémami"/>
 </figure>
 Obrázok: Rôzne typy súčasných systémov založených na AI pre vzdelávanie (podľa Holmes a kol. 2019[^2]).
 

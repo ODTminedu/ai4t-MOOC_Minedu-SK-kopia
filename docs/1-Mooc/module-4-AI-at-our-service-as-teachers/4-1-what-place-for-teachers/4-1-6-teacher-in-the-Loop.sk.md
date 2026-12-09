@@ -31,7 +31,7 @@ Na obrázku sú zobrazené rôzne úrovne zapojenia učiteľa pri autonómnom ro
 
 <a href="https://view.genial.ly/63aad9b7560d05001916bb98" target="_blank">
 <figure>
-  <img src="Images/Teacher-in-the-Loop-SK.jpg" alt="Reprezentácia modelu „učiteľ v slučke“" />  
+  <img src="Images/Teacher-in-the-Loop-SK.png" alt="Reprezentácia modelu „učiteľ v slučke“" />  
   <figcaption>Obrázok 1: Rôzne stupne ľudského vplyvu pri autonómnom rozhodovaní vo vzdelávaní a odbornej príprave. (Upravené podľa správy „Emerging technologies and the teaching profession“).</figcaption>
 </figure></a>  
 

@@ -56,7 +56,7 @@ Prípadová štúdia zachytáva stav z januára 2023. Postup vytvárania žiacky
 
 <a href="Documents/AI4T-Template-Case-study-Duolingo-sk.pdf" target="_blank">
 <figure>
-  <img src="Images/Template-Duolingo-for-School-SK.png" alt="Vyplnená šablóna AI funkcií služby Duolingo for Schools"/>
+  <img src="Images/Template-Duolingo-for-School-SK.jpg" alt="Vyplnená šablóna AI funkcií služby Duolingo for Schools"/>
 </figure></a>
 
 ```

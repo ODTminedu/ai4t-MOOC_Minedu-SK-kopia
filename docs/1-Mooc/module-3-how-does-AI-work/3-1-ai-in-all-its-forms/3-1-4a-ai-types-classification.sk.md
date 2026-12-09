@@ -22,7 +22,7 @@ Krátka aktivita na zhodnotenie digitálnej umelej inteligencie (známej aj ako 
 Kliknite na nasledujúci obrázok.
 
 <figure>
-  <img src="Images/VisuelQUIZDigitalAI-SK.jpg" alt="Digitálna umelá inteligencia"/>  
+  <img src="Images/VisuelQUIZDigitalAI-SK.png" alt="Digitálna umelá inteligencia"/>  
 </figure>
 
 <center><iframe width="818" height="404" src="3-1-4a-activity-what-type-of-ai/3-1-4a-Digital-AI-sk.html" frameborder="0" allowfullscreen></iframe></center>

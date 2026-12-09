@@ -40,7 +40,7 @@ Boli identifikované štyri úrovne rizika, od minimálneho až po neprijateľn�
 4. **Minimálne alebo žiadne riziko**: Návrh umožňuje voľné používanie umelej inteligencie s minimálnym rizikom. Patria sem napríklad videohry alebo spamové filtre, ktoré využívajú umelú inteligenciu. Do tejto kategórie patrí prevažná väčšina AI systémov, ktoré sa v súčasnosti používajú v EÚ.
 
 <figure>
-<img src="Images/AI-Risks-EC-SK.jpg" alt="Úprava návrhu týkajúceho sa vykazovania rizík umelej inteligencie, ktorý predložila Európska komisia.">
+<img src="Images/AI-Risks-EC-SK.png" alt="Úprava návrhu týkajúceho sa vykazovania rizík umelej inteligencie, ktorý predložila Európska komisia.">
 <figcaption>Navrhované 4 úrovne rizika umelej inteligencie podľa Aktu o umelej inteligencii od Európskej komisie.</figcaption>
 </figure>
 
