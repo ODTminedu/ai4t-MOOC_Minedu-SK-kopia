@@ -38,7 +38,7 @@ Mnohé takéto senzory a softvérové nástroje nám už dnes poskytujú spätn�
 
 V tomto kontexte prinášame **lekciu *Prechádzka svetom AI* so sériou troch úvodných videí**, v ktorých sa do týchto otázok ponoríme hlbšie. Preskúmame tiež úlohu, ktorú môže v oblasti školstva zohrávať umelá inteligencia, konkrétne analytika učenia. Analytikou učenia sa zvyčajne myslí pozorovanie, analýza a vizualizácia digitálneho správania žiaka v rámci jeho vzdelávacích aktivít v online prostredí.
 
-## Video č. 1: Prechádzka svetom AI: proces učenia vo vzdelávaní
+## Video č. 1: Prechádzka svetom AI: Proces učenia sa vo vzdelávaní
 
 *Pozrite si nasledujúce video (2 min 50 s)*
 
