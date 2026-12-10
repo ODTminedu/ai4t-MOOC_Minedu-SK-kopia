@@ -23,9 +23,15 @@ Umelú inteligenciu možno rozdeliť do rôznych kategórií podľa jej schopnos
 <center><iframe width="860" height="540" src="3-1-3a-activity-what-type-of-ai/3-1-3a-AI-types-relations-EN.html" frameborder="0" allowfullscreen></iframe></center>
 
 **Čo znázorňuje schéma?**
-- Silná umelá inteligencia predstavuje koncept AI so všeobecnými schopnosťami porovnateľnými s ľudskou inteligenciou. 
-- Slabá umelá inteligencia označuje systémy AI zamerané na konkrétne úlohy. 
-- Symbolická umelá inteligencia využíva explicitne vyjadrené znalosti a pravidlá. 
-- Strojové učenie umožňuje systémom učiť sa z údajov. 
-- Neurónové siete predstavujú jeden z prístupov strojového učenia. 
+
+- Silná umelá inteligencia predstavuje koncept AI so všeobecnými schopnosťami porovnateľnými s ľudskou inteligenciou.
+  
+- Slabá umelá inteligencia označuje systémy AI zamerané na konkrétne úlohy.
+  
+- Symbolická umelá inteligencia využíva explicitne vyjadrené znalosti a pravidlá.
+  
+- Strojové učenie umožňuje systémom učiť sa z údajov.
+  
+- Neurónové siete predstavujú jeden z prístupov strojového učenia.
+  
 - Hlboké učenie využíva neurónové siete s viacerými vrstvami. 
