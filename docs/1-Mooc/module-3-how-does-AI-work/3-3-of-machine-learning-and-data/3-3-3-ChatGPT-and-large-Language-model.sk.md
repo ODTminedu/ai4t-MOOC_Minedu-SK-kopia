@@ -31,21 +31,21 @@ Pre lepšie pochopenie jazykových modelov pripravil pedagogický tím AI4T sér
 ### 1. diel: Ako fungujú jazykové modely?
 
 **Ako funguje ChatGPT? Vysvetlené za menej ako 5 minút**  
-Zhrnutie: Úvodné video o jazykových modeloch, ktoré sú základom nástrojov ako ChatGPT a Bard. Je určené širokému publiku, najmä žiakom a učiteľom stredných škôl.
+Zhrnutie: Úvodné video o jazykových modeloch, ktoré sú základom nástrojov ako ChatGPT a Bard. Je určené širokému publiku, najmä žiakom a učiteľom stredných škôl. Video je dostupné vo francúzskom jazyku. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/K8gOvC8gvB4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
 ### 2. diel: Ako priviesť jazykový model k splneniu úlohy?
 
 **Promptovanie alebo umenie dorozumievania s ChatGPT – vysvetlené za 5 minút.**  
-Zhrnutie: Toto video predstavuje koncept písania promptov, teda textových zadaní v prirodzenom jazyku, na základe ktorých jazykový model ako ChatGPT vykoná určitú úlohu. Vo videu sa uvádzajú dva spôsoby promptovania: vysvetlenie úlohy prirodzeným jazykom alebo poskytnutie príkladov, ako sa úloha vykonáva.
+Zhrnutie: Toto video predstavuje koncept písania promptov, teda textových zadaní v prirodzenom jazyku, na základe ktorých jazykový model ako ChatGPT vykoná určitú úlohu. Vo videu sa uvádzajú dva spôsoby promptovania: vysvetlenie úlohy prirodzeným jazykom alebo poskytnutie príkladov, ako sa úloha vykonáva. Video je dostupné vo francúzskom jazyku. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/8IQ9i_QoA3A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
 ### 3. diel: Limity a slabiny jazykových modelov
 
 **Aké sú limity ChatGPT? Vysvetlené za 5 minút**  
-Zhrnutie: Jazykové modely ako ChatGPT či Bard preukazujú pôsobivú schopnosť riešiť najrôznejšie úlohy. Majú však aj veľa obmedzení a slabín!
+Zhrnutie: Jazykové modely ako ChatGPT či Bard preukazujú pôsobivú schopnosť riešiť najrôznejšie úlohy. Majú však aj veľa obmedzení a slabín! Video je dostupné vo francúzskom jazyku. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/xXHWTC4mJBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
@@ -60,12 +60,13 @@ Zhrnutie: Toto video predstavuje hlavné silné stránky jazykových modelov ako
 - ich „sedliacky rozum“ v určitých kontextoch;
 - ich schopnosť pomáhať pri vymýšľaní kreatívnych nápadov.
 
+Video je dostupné vo francúzskom jazyku.
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/5HVR3cVFot4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
 ### 5. diel: Písanie pokročilých promptov a uvažovanie
 Zhrnutie: Toto video ukazuje, ako dokážu jazykové modely ako ChatGPT či Bard využívať jednoduché uvažovanie na riešenie daného problému.
 Niekedy je však potrebné použiť rôzne techniky **pokročilého promptovania**, ktoré im pomôžu so zorganizovaním takýchto úvah.
-Video predstavuje niektoré z týchto techník (napr. myšlienkové reťazce), potom diskutuje o pôvode a obmedzeniach týchto schopností uvažovania.
+Video predstavuje niektoré z týchto techník (napr. myšlienkové reťazce), potom diskutuje o pôvode a obmedzeniach týchto schopností uvažovania. Video je dostupné vo francúzskom jazyku. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/uLMqTPmvqPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
