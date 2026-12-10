@@ -47,6 +47,7 @@ Správne odpovede nájdete pod obrázkom:
 </figure></a>
 
 Správne odpovede: 
+
 **Prirodzená interakcia**
 - 1953 – Vznik Cambridge Language Research Unit 
 - 1954 – Ukážka strojového prekladu: experiment Georgetown–IBM 
