@@ -20,6 +20,7 @@ Vo vedeckej literatúre možno nájsť mnoho typov umelej inteligencie. Pozrime 
 - **Slabá umelá inteligencia**
 
   Ide o umelú inteligenciu, ktorú poznáme dnes: je to algoritmus, ktorý sa „učí“ tým, že prispôsobuje svoje parametre učebným dátam. Nie je obdarený mentálnymi ani kognitívnymi schopnosťami, ale je schopný vykonávať konkrétnu úlohu, niekedy dokonca oveľa efektívnejšie než človek.
+  
 - **Silná umelá inteligencia**
   
   Umelá inteligencia, ktorá je schopná kopírovať ľudské schopnosti (napr. učenie sa, chápanie, porozumenie, uvažovanie, rozhodovanie, vedomie či emócie). Cieľom vedcov je vyvinúť „silnú“ umelú inteligenciu, ktorá by vedela byť autonómna a všestranne využiteľná aj v nečakaných situáciách. Súčasné výsledky však ukazujú, že tento ideál silnej umelej inteligencie je technicky nemožný. Silná umelá inteligencia tak dodnes nevznikla, je iba teoretickým konceptom.
@@ -31,6 +32,7 @@ Vo vedeckej literatúre možno nájsť mnoho typov umelej inteligencie. Pozrime 
 - **Symbolická umelá inteligencia**
   
   Tento prístup k umelej inteligencii, na ktorý odkazujú aj výrazy „umelá inteligencia založená na pravidlách“ či „klasická umelá inteligencia“, je založený na logike a existujúcich znalostiach, ktoré poskytujú ľudskí odborníci. Z historického hľadiska je symbolický prístup starší – používa sa v expertných systémoch a novšie aj pri vývoji tzv. sémantického webu.
+  
 - **Strojové učenie (digitálny prístup)**
   
   Tento prístup, tiež známy ako „digitálny prístup“, je založený na dátach a učení. Prístup strojového učenia zahŕňa umelé neurónové siete a hlboké učenie, keď je k dispozícii viacero vrstiev takýchto výpočtových jednotiek.[^1] V poslednom čase sa výrazne zefektívnil, a to vďaka zvýšenej výpočtovej rýchlosti a lepšej architektúre procesorov vrátane grafických procesorov a cloud computingu. Tento prístup nám umožňuje napríklad automaticky prepisovať diktované texty alebo rozpoznávať objekty na obrázkoch. Vyžaduje si veľa dát a je založený na štatistických prístupoch.
@@ -44,8 +46,10 @@ Vo vedeckej literatúre možno nájsť mnoho typov umelej inteligencie. Pozrime 
 
 V rámci prístupov strojového učenia existujú dva typy systémov umelej inteligencie v závislosti od toho, ako využívajú trénovacie dáta:[^2]
 
-- **Učenie s dohľadom**  
+- **Učenie s dohľadom**
+  
   *Pod týmto pojmom sa myslí používanie označených dát (napríklad fotografií, na ktorých je uvedené, či sú na nich vyobrazené mačky alebo nie) na trénovanie algoritmov. Tieto prístupy si vytvárajú vlastné metódy na predpovedanie toho, ako by mali byť obrázky označené.*
+  
 - **Učenie bez dohľadu**  
   *Učenie bez dohľadu sa môže použiť, keď nemáme k dispozícii kvalitne označené dáta. Dokáže v dátach dobre objavovať nové zhluky a asociácie, ktoré by človek nemusel úspešne identifikovať alebo označiť. Keďže takto vytvorené označenia sú často neúplné alebo nepresné, mnohé aplikácie (napríklad odporúčacie systémy) prístupy učenia sa s dohľadom a bez dohľadu kombinujú.*
 
