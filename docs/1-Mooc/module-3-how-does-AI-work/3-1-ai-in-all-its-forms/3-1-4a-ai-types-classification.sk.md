@@ -18,9 +18,6 @@ type: aktivita
 
 Krátka aktivita na zhodnotenie digitálnej umelej inteligencie (známej aj ako _strojové učenie_) a toho, čo dokáže a čo nie.
 
-**Prístup k aktivite**  
-Kliknite na nasledujúci obrázok.
-
 <figure>
   <img src="Images/VisuelQUIZDigitalAI-SK.png" alt="Digitálna umelá inteligencia"/>  
 </figure>
