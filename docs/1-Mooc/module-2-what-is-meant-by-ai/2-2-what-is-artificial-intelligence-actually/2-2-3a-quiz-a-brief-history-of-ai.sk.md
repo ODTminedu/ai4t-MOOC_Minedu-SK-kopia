@@ -18,9 +18,6 @@ type: aktivita
  Na záver tejto lekcie si pár otázkami otestujete svoje znalosti o dejinách umelej inteligencie.
 
 
-**Prístup k aktivite**  
-Kliknite na nasledujúci obrázok
-
 <figure> 
   <img src="Images/VisuelQUIZAbitofHistory-SK.png" alt="Ilustrácia na prístup ku kvízu o dejinách AI"/>  
 </figure>
