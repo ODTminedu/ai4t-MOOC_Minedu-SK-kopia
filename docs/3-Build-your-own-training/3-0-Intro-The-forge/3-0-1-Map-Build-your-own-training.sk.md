@@ -1,5 +1,5 @@
 ---
-title: "3.0.1 3-stupňová metodická mapa"
+title: "3.0.1 Prehľad troch krokov"
 description: Prezentácia metodiky procesu "Vytvorte si vlastný kurz"
 contributor: Marie, Collin - Inria
               Bénédicte, Cardon - Inria
@@ -9,19 +9,18 @@ contributor: Marie, Collin - Inria
               
 ## Vytvorte si vlastný kurz pomocou GitHub
 
-Na vytvorenie a umiestnenie AI4T Mooc a doplnkových školiacich zdrojov sme sa vo vzdelávacom laboratóriu Inria rozhodli použiť GitHub, nástroj, ktorý bežne používajú vývojári, t. j. **forge**.
+Na vytvorenie a sprístupnenie kurzu AI4T Mooc a doplnkových vzdelávacích materiálov sa vo vzdelávacom laboratóriu Inria rozhodli využiť GitHub, platformu, ktorú bežne používajú vývojári na spoločnú prácu na projektoch.
 
-Toto riešenie nám umožnilo spoluvytvárať, organizovať, udržiavať, prekladať a zdieľať vzdelávacie zdroje určené pre AI4T. Je tiež open source a zadarmo.
+Toto riešenie umožnilo spoluvytvárať, organizovať, spravovať, prekladať a zdieľať vzdelávacie materiály AI4T. GitHub je navyše bezplatný a podporuje prácu s otvoreným zdrojovým kódom.
 
-## Ako používať Github na vytvorenie vlastného vzdelávacieho kurzu AI
+## Ako používať Github na vytvorenie vlastného kurzu o AI
 
-Táto časť **Vytvorte si vlastný kurz** je metodika, ktorá krok za krokom podporuje tých, ktorí chcú použiť zdroje AI4T Mooc, preložiť ich a usporiadať tak, aby si mohli vytvoriť vlastný "kurz o AI pre učiteľov".
+Časť **Vytvorte si vlastný kurz** ponúka podrobný návod pre všetkých, ktorí chcú využiť vzdelávacie materiály AI4T MOOC, preložiť ich a usporiadať podľa vlastných potrieb tak, aby si mohli vytvoriť vlastný kurz o umelej inteligencii pre učiteľov.
 
-Tu je graficky znázornený postup "Vytvorte si vlastný kurz" v 3 krokoch.
+Nasledujúca schéma znázorňuje postup vytvorenia vlastného kurzu v troch krokoch.
 
 <figure class="inline-image">
     <img src="Images/3-0-Activateur-BYOT-map.png" alt="Activateur sur la carte BYOT.">
-    <p>Kliknutím na<b>aktivátor</b> priradený ku každej časti sa dostanete k prezentácii každej časti a k odkazom na jednotlivé stránky.</p>
-</figure>
+ 
 
 <center><iframe width="640" height="360" src="https://view.genial.ly/6548e0ab0579450011b6ab57" frameborder="0" allowfullscreen></iframe></center>
