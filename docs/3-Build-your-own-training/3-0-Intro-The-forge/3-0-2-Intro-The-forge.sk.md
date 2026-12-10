@@ -26,7 +26,7 @@ Príkladom je platforma https [Digital Education Commons](https://forge.aeif.fr/
 
 ## Riešenie, ktoré podporuje a uľahčuje viacjazyčnosť
 
-Vzdelávacie laboratórium Inria Learning Lab pravidelne využíva platformy forge založené na systéme Git na spoločnú tvorbu a šírenie otvorených vzdelávacích materiálov. Toto riešenie sme už využili pri tvorbe dvojjazyčných materiálov pre online kurz[Environmental impact of digital technologies](https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/index.html){:target="_blank"}.
+Vzdelávacie laboratórium Inria Learning Lab pravidelne využíva platformy forge založené na systéme Git na spoločnú tvorbu a šírenie otvorených vzdelávacích materiálov. Toto riešenie sme už využili pri tvorbe dvojjazyčných materiálov pre online kurz [Environmental impact of digital technologies](https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/index.html){:target="_blank"}.
 
 V rámci projektu AI4T sme následne tento postup prispôsobili tak, aby umožňoval vytvárať **viacjazyčný vzdelávací obsah**. 
 
