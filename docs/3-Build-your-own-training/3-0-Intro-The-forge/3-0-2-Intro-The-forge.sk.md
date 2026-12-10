@@ -1,45 +1,50 @@
 ---
-názov: "3.0.2 Forge a viacjazyčnosť
-popis: Predstavenie AI4T forge a jeho podpory viacjazyčnosti - Online nástroj na spoluprácu na vzdelávacom obsahu.
-prispievateľ: Marie, Collin - Inria
+title: "3.0.2 Forge a viacjazyčnosť"
+description: Predstavenie platformy forge využívanej v projekte AI4T a jej možností pri tvorbe viacjazyčného obsahu. Online nástroj na spoločnú tvorbu vzdelávacích materiálov.
+contributor: Marie, Collin - Inria
               Bénédicte, Cardon - Inria
               Laurence, Farhi - Inria
               Benoit, Rospars - Inria
 ---
 
-## Čo je to kováčska dielňa?
+## Čo je forge?
 
-"Software forge" [^forgedef] je pôvodne online nástroj na spoluprácu na softvérových projektoch. Môže sa používať aj širšie na spoločné úpravy a publikovanie digitálnych zdrojov (webových stránok, databáz, dokumentov kurzov atď.).
+**Forge (softvérová vývojová platforma)** [^forgedef] je pôvodne online nástroj určený na spoluprácu pri vývoji softvéru. Možno ho však využiť aj širšie, napríklad na spoločnú úpravu a publikovanie digitálnych materiálov, ako sú webové stránky, databázy či vzdelávacie dokumenty.
 
-Forge ponúka :
+Platforma forge ponúka :
 
-- online úložisko súborov, ktoré možno synchronizovať s vlastným počítačom, aby boli údaje vždy k dispozícii;
+- **Online úložisko súborov**, ktoré možno synchronizovať s vlastným počítačom, aby boli údaje vždy dostupné.
 
-- nástroje na správu verzií na sledovanie zmien;
+- **Nástroje na správu verzií**, ktoré umožňujú uchovávať históriu vykonaných zmien.
 
-- nástroje na spoluprácu na opravu chýb a navrhovanie nových nápadov;
+- **Nástroje na spoluprácu**, pomocou ktorých možno opravovať chyby a navrhovať nové riešenia.
 
-- nástroje na vytváranie webových stránok, publikovanie softvéru online alebo transformáciu textových súborov na komplexné dokumenty (prezentácie, diagramy atď.).
+- **Nástroje na tvorbu a publikovanie obsahu**, napríklad na vytváranie webových stránok, zverejňovanie softvéru alebo premenu textových súborov na komplexnejšie dokumenty, ako sú prezentácie či diagramy.
 
-Hoci forky využívajú najmä vývojári softvéru, komunita v oblasti vzdelávania a odbornej prípravy môže z tohto typu platforiem tiež výrazne profitovať. Forge [Digital Education Commons](https://forge.aeif.fr/framaka/que-la-forge-soit-avec-toi#quest-ce-quune-forge-){:target="_blank"} vytvorený Alexisom Kauffmannom teraz podporuje [francúzske ministerstvo školstva](https://www.education.gouv.fr){:target="_blank"}.
+Hoci platformy forge využívali najmä vývojári softvéru, veľký prínos môžu mať aj pre oblasť vzdelávania a odbornej prípravy.
+Príkladom je platforma https [Digital Education Commons](https://forge.aeif.fr/framaka/que-la-forge-soit-avec-toi#quest-ce-quune-forge-){:target="_blank"}, ktorú vytvoril Alexis Kauffmann a ktorú v súčasnosti podporuje aj [francúzske ministerstvo školstva](https://www.education.gouv.fr){:target="_blank"}.
 
 ## Riešenie, ktoré podporuje a uľahčuje viacjazyčnosť
 
-Na spoluvytváranie a distribúciu otvorených vzdelávacích zdrojov sa vo vzdelávacom laboratóriu Inria pravidelne používajú knižnice Git. Mali sme možnosť využiť toto riešenie na vytvorenie dvojjazyčných zdrojov pre Mooc [Environmental impact of digital technologies](https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/index.html){:target="_blank"}.
+Vzdelávacie laboratórium Inria Learning Lab pravidelne využíva platformy forge založené na systéme Git na spoločnú tvorbu a šírenie otvorených vzdelávacích materiálov. Toto riešenie sme už využili pri tvorbe dvojjazyčných materiálov pre online kurz[Environmental impact of digital technologies](https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/en/index.html){:target="_blank"}.
 
-Pre projekt AI4T sme potom prispôsobili našu metodiku na vytvorenie **viacjazyčného systému**. Mooc je teraz k dispozícii v 5 jazykoch.
+V rámci projektu AI4T sme následne tento postup prispôsobili tak, aby umožňoval vytvárať **viacjazyčný vzdelávací obsah**. 
 
-## **Ako vytvoriť vlastný školiaci kurz, postup v 3 krokoch**
+## **Vytvorte si vlastný kurz v troch krokoch**
 
-- Krok 1 - Rozdvojenie Mooc: Vytvorte si vlastný repozitár AI4T na GitHub.
+**Krok 1 - Vytvorenie kópie kurzu (fork)**
+Vytvorte si vlastnú kópiu repozitára AI4T na GitHube.
 
-- Krok 2 - Preklad zdrojov Mooc: Jednoduchá metodika prekladu textov a obsahu a kontrola výsledku.
+**Krok 2 - Preklad materiálov MOOC**
+Postupujte podľa jednoduchého návodu na preklad textov a ďalšieho obsahu kurzu a kontrolu výsledkov.
 
-- Krok 3 - Zobrazenie a zdieľanie: Zobrazenie vašich zdrojov na statickej webovej stránke a aktualizácia viacjazyčnej navigácie.
+**Krok 3 - Zobrazenie a zdieľanie**
+Zobrazte si svoje vzdelávacie materiály na statickej webovej stránke a upravte viacjazyčnú navigáciu.
 
 Teraz si môžete vytvoriť vlastný kurz!
 
-**Upozorňujeme**, že hoci sme sa snažili čo najpresnejšie predstaviť jednotlivé fázy spojené s generovaním stránok Mooc v novom jazyku, odporúčame, aby sa na technickej časti (fork úložiska, generovanie textu v novom jazyku) podieľal vývojár alebo niekto, kto má skúsenosti s IT.
-generovanie textu v cieľovom jazyku, aktualizácia súborov .py alebo .yml, generovanie statických webových stránok).
+**Dôležité upozornenie**: Hoci sme sa snažili jednotlivé kroky pri vytváraní stránok kurzu MOOC v novom jazyku opísať čo najpodrobnejšie, odporúčame, aby sa na technickej časti podieľal vývojár alebo osoba s pokročilejšími IT zručnosťami.
+
+Ide najmä o vytvorenie vlastnej kópie repozitára (fork), generovanie textov v cieľovom jazyku, úpravu súborov .py alebo .yml a generovanie statických webových stránok.
 
 [^forgedef]: Opis Alexisa Kauffmanna vo francúzskej kovárni [La Forge des Communs Numériques Éducatifs](https://forge.aeif.fr/framaka/que-la-forge-soit-avec-toi#quest-ce-quune-forge-){:target="_blank"}
