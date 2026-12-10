@@ -18,8 +18,6 @@ type: aktivita
 
 Táto krátka aktivita sa vracia ku klasifikácii 3 stupňov zapojenia AI do rozhodovania, pričom každý stupeň je ilustrovaný príkladom z oblasti vzdelávania.
 
-**Prístup k aktivite**  
-*Kliknite na nasledujúci obrázok*
 
 <figure>
   <img src="Images/VisuelQUIZTypologyofAIinvolveddecisionmaking-SK.png" alt="Ilustrácia k aktivite o rozhodovaní s AI vo vzdelávaní"/>  
