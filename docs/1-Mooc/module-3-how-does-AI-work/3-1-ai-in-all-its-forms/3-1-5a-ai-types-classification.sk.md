@@ -18,8 +18,6 @@ type: aktivita
 
 Krátka aktivita na zhodnotenie symbolickej umelej inteligencie a toho, čo dokáže a čo nie.
 
-**Prístup k aktivite**  
-Kliknite na nasledujúci obrázok.
 
 <figure>
   <img src="Images/VisuelQUIZSymbolicAI-SK.png" alt="Symbolická umelá inteligencia"/>  
