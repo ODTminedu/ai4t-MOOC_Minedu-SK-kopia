@@ -42,5 +42,5 @@ Kliknutím na nasledujúci obrázok spustíte interaktívny tutoriál, ktorý v�
 
 <a href="https://pixees.fr/classcodeiai/app/tuto2/" target="_blank"><figure>
   <img src="Images/Tuto-M2-BoostedIA-EN.png" />
-  <figcaption> Tutoriál č. 2: Lepšie s AI? </figcaption>
+  <figcaption> Tutoriál č. 2: Vylepšené pomocou AI? </figcaption>
 </figure></a>
