@@ -1,6 +1,6 @@
 ---
 title: "1.1.3 Video: Analytika učenia sa"
-description: Video 3 Prechádzka svetom AI – Analytika učenia
+description: Video 3 Prechádzka svetom AI – Analytika učenia sa
 contributor:  Anne, Boyer - Loria
               Armelle, Brun - Loria
               Azim, Roussanaly - Loria
@@ -9,9 +9,9 @@ type: video
 ---
 ??? info "Metadata"
     - Id: EU.AI4T.O1.M1.1.3v
-    - Title: 1.1.3 Video: Prechádzka svetom AI – Analytika učenia
+    - Title: 1.1.3 Video: Prechádzka svetom AI – Analytika učenia sa
     - Type: video
-    - Description: Video 3 Prechádzka svetom AI – Analytika učenia
+    - Description: Video 3 Prechádzka svetom AI – Analytika učenia sa
     - Subject: Umelá inteligencia pre učiteľov a od učiteľov
     - Authors:
         - AI4T 
@@ -22,8 +22,8 @@ type: video
     - Licence: CC BY 4.0
     - Date: 2022-11-15
 
-# Prechádzka svetom AI – Analytika učenia
-## Video č. 3: Prechádzka svetom AI – Analytika učenia
+# Prechádzka svetom AI – Analytika učenia sa
+## Video č. 3: Prechádzka svetom AI – Analytika učenia sa
 Pozrite si nasledujúce video (2 min 40 s)
 
 
