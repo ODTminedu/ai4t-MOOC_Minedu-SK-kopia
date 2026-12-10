@@ -9,7 +9,7 @@ type: video
 ---
 ??? info "Metadata"
     - Id: EU.AI4T.O1.M1.1.1v
-    - Title: 1.1.1 Video: Prechádzka svetom AI: proces učenia vo vzdelávaní
+    - Title: 1.1.1 Video: Prechádzka svetom AI: Proces učenia sa vo vzdelávaní
     - Type: video
     - Description: Video 1 Prechádzka svetom AI: proces učenia vo vzdelávaní
     - Subject: Umelá inteligencia pre učiteľov a od učiteľov
@@ -23,7 +23,7 @@ type: video
     - Date: 2022-11-15
 
 
-# Prechádzka svetom AI: proces učenia vo vzdelávaní
+# Prechádzka svetom AI: Proces učenia sa vo vzdelávaní
 ## Úvod
 
 Dnes je už všeobecne známe, že mnohé webové stránky nám dokážu odporučiť film alebo produkt na základe toho, čo sme si v minulosti pozreli a čo sa nám páčilo. Niektoré z týchto stránok vedia dokonca určiť, na ktoré filmy môžeme ísť s rodinou a ktoré sú vhodné skôr pre skupinu priateľov.
