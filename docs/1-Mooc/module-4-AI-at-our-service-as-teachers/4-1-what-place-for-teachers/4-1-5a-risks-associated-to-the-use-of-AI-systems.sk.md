@@ -19,8 +19,6 @@ type: aktivita
 Existuje 7 požiadaviek, ktoré musí AI systém spĺňať, aby sa dal považovať za dôveryhodný.
 Priraďte tieto požiadavky k ich definíciám.
 
-**Spustenie aktivity**  
-Kliknite na nasledujúci obrázok
 
 <figure><img src="Images/VisuelQUIZThe7keyrequirementsfortrustworthyAI-SK.png" alt="Ilustrácia k aktivite zameranú na rozhodovanie s pomocou AI"/>  
 </figure>
