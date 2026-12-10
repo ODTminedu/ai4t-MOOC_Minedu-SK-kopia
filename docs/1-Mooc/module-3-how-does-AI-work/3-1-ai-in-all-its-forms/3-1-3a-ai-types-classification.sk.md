@@ -22,6 +22,7 @@ Umelú inteligenciu možno rozdeliť do rôznych kategórií podľa jej schopnos
 
 <center><iframe width="860" height="540" src="3-1-3a-activity-what-type-of-ai/3-1-3a-AI-types-relations-EN.html" frameborder="0" allowfullscreen></iframe></center>
 
+
 **Čo znázorňuje schéma?**
 
 - Silná umelá inteligencia predstavuje koncept AI so všeobecnými schopnosťami porovnateľnými s ľudskou inteligenciou.
