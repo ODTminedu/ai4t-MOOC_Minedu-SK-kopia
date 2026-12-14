@@ -27,3 +27,15 @@ type: video
 *Pozrite si nasledujúce video (3 min 10 s)*.
 
 <center><iframe width="640" height="360" src="https://www.youtube.com/embed/-lXaKpwzCSo?rel=0&showinfo=0&cc_load_policy=1&hl=fr&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+
+??? note "Slovenský prepis videa"
+
+    Pri práci s digitálnymi nástrojmi za sebou žiaci zanechávajú množstvo „digitálnych stôp“. Niektoré vznikajú bez toho, aby žiaci museli niečo urobiť. Napríklad pri prístupe k službe alebo serveru zanechajú záznam o pripojení k danej službe. Iné stopy zanechávajú vedome a vyžadujú si určitú aktivitu, napríklad písanie, pridávanie komentárov či hodnotenie. Ďalšie stopy súvisia s výkonom žiakov a výsledkami ich aktivít v digitálnom vzdelávacom prostredí.
+
+    Všetky tieto stopy vytvárajú údaje, ktoré možno analyzovať pomocou technológií umelej inteligencie. Môžeme si teda položiť otázku: Ako môžeme analyzovať tieto digitálne stopy tak, aby sme podporili žiakov pri učení a učiteľov pri vyučovaní? Ak sa pozrieme na športový tréning, môžeme sledovať napríklad dĺžku fyzickej aktivity, čas spánku alebo regenerácie. Iné stopy sú oveľa presnejšie a môžu zachytávať takzvané biologické signály, vrátane emócií športovca.
+
+    V športovom kontexte môžu tieto stopy napríklad pomôcť lepšie prispôsobiť tréning športovca alebo mu vybrať vhodnejšiu obuv. A čo keby sme podobné nástroje využívajúce umelú inteligenciu na analýzu digitálnych stôp použili aj vo vzdelávaní? Žiakom môžeme ponúknuť veľmi účinné nástroje, ktoré im pomôžu zhodnotiť, kde sa aktuálne nachádzajú vzhľadom na cieľové kompetencie a svoje správanie, pričom môžu zohľadniť chyby, ktoré urobili, ale aj úspechy, ktoré dosiahli.
+
+    Možno im poskytnúť aj ďalšie užitočné informácie pomocou prediktívnych modelov. Môžeme im napríklad ponúknuť ďalšie personalizované zdroje, ktoré im pomôžu zvýšiť šancu uspieť na ich vzdelávacej ceste. Z pohľadu učiteľov sa môžeme opýtať: Ako možno dostupné stopy o učení využiť na to, aby učitelia mohli prispôsobiť svoje vyučovacie stratégie a pedagogické postupy? Pomocou nástroja, akým je napríklad dashboard, možno analyzovať a vizualizovať správanie žiakov a pomôcť tak učiteľom lepšie pochopiť situáciu konkrétneho žiaka alebo skupiny žiakov v danom okamihu či v priebehu času a následne navrhnúť možné kroky a zdroje, ktoré podporia rozhodovanie učiteľa.
+
+    Tieto odporúčania môžu sprevádzať aj vysvetlenia, aby sa učiteľ mohol rozhodnúť, či ich využije alebo nie. A napokon, môžu všetky tieto poznatky, ktoré poskytujú nástroje AI, pomôcť aj škole lepšie sa organizovať a meniť, aby už vzdelávanie nemuselo prebiehať v tak presne vymedzených koridoroch, ale po rozmanitejších cestách, ktoré môžu byť o niečo zložitejšie, ale predovšetkým oveľa viac personalizované?
