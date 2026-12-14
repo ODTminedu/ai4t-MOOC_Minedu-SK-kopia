@@ -25,7 +25,7 @@ Hlavná postava, _Guillaume_, objavuje nové a nečakané spôsoby využitia ume
 **Chcete objaviť nečakané využitie umelej inteligencie?** 
 Pozrite si nasledujúce video _(1 min 26 s)_.
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/97ZljRHjJq8?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/phBX69caI0A?rel=0" title="Video ku kapitole 3.1.1 v angličtine" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
