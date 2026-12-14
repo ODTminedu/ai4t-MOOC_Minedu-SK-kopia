@@ -31,3 +31,15 @@ Diskusia medzi _Guillaumom_ a _asistenčnou linkou_ sa následne preorientuje na
 _Pozrite si nasledujúce video (1 min 51 s):_
 
 <center><iframe width="640" height="360" src="https://www.youtube.com/embed/CpS2_IsY2EI?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+
+??? note "Slovenský prepis videa"
+
+    Linka pomoci. Guillaume, čo ťa dnes privádza? Môj bratranec Theo mi povedal, že umelá inteligencia by nás mohla nahradiť v práci. Možno jeho, ale neviem si predstaviť, ako by AI mohla nahradiť mňa v kancelárii. Iba ak by mala poriadnu zásobu dobrých vtipov.
+
+    Sú ľudia na odpis? Trochu som sa na to pozrel a niektoré štúdie naznačujú, že v najbližších 10 až 20 rokoch to ovplyvní každé druhé pracovné miesto. Áno, iné štúdie hovoria o 15 %. Je to zložitá téma. Rovnaká otázka sa objavila aj počas priemyselnej revolúcie, keď stroje nahradili 90 % pracovných miest v poľnohospodárstve. Napriek tomu by sa dnes nikto nechcel vrátiť ku kosám ani sa vzdať práčky.
+
+    Taký je príbeh inovácií. Áno, samozrejme, ale teraz je to iné. Keď dnes hovoríme o počítačoch, hovoríme o automatickom spracovaní informácií. Nejde o nahrádzanie pracovníkov. Ide o nahrádzanie duševnej práce. S príchodom umelej inteligencie budú všetky naše schopnosti a napokon aj my sami nahradení. Prázdniny pre všetkých! Väčšina povolaní nezaniká, ale mení sa. Ako povedal ekonóm a výskumník Gregory Verdugo: „Je ťažké predpovedať, čo bude technicky možné automatizovať.“
+
+    Uniká ti podstata. Nie, neuniká. Len hovorím, že nie som veštec. Neviem, či bude moja práca niekedy úplne automatizovaná. Viem však, že nechcem žiť v spoločnosti, ktorá nechá umelú inteligenciu rozhodovať za mňa. Čo chceš ty? Čo si o tom myslíš? Skôr než ti odpoviem, chcem o tom vedieť trochu viac. Dobre.
+
+    Urobím si vlastné pátranie, aby som si vytvoril vlastný názor.
