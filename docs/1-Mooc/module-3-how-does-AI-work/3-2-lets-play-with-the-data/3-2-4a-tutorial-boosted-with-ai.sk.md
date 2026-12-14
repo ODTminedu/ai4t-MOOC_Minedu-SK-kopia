@@ -40,7 +40,7 @@ V tomto tutoriáli si vyskúšate prácu s obrázkami a zistíte, akú úlohu zo
 **Teraz je rad na vás!**  
 Kliknutím na nasledujúci obrázok spustíte interaktívny tutoriál, ktorý vás prevedie celým postupom. 
 
-<a href="https://pixees.fr/classcodeiai/app/tuto2/" target="_blank"><figure>
+<a href="https://pixees.fr/classcodeiai/app/tuto2/?lang=en" target="_blank"><figure>
   <img src="Images/Tuto-M2-BoostedIA-EN.png" />
   <figcaption> Tutoriál č. 2: Vylepšené pomocou AI? </figcaption>
 </figure></a>

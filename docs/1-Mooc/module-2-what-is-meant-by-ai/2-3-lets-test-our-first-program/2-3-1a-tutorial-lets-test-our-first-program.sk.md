@@ -41,6 +41,6 @@ A môžeme sa pustiť do trénovania umelej inteligencie!
 **Ako funguje program založený na umelej inteligencii?**
 Kliknutím na nasledujúci obrázok spustíte interaktívny tutoriál, ktorý vás prevedie celým postupom.
 
-<a href="https://pixees.fr/classcodeiai/app/tuto1/" target="_blank"><figure>
+<a href="https://pixees.fr/classcodeiai/app/tuto1/?lang=en" target="_blank"><figure>
   <img src="Images/Tuto-M1-FirstProgram-EN.png" />
 </figure></a>

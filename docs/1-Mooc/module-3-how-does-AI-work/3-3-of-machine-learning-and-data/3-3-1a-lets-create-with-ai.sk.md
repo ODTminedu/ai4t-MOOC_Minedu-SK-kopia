@@ -40,6 +40,6 @@ Aktivitu môžete využiť aj pri práci so žiakmi v triede.
 **Chcete si to vyskúšať?**  
 Kliknutím na nasledujúci obrázok spustíte interaktívnu aktivitu. 
 
-<a href="https://pixees.fr/classcodeiai/app/tuto3-ai4t/" target="_blank"><figure>
+<a href="https://pixees.fr/classcodeiai/app/tuto3-ai4t/?lang=en" target="_blank"><figure>
   <img src="Images/Tuto-M3-HumanandAI-EN.png"/>
 </figure></a>
