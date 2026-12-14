@@ -33,7 +33,3 @@ Môže ísť napríklad o:
 
 _Krátky záver:_
 **AI často používame aj vtedy, keď si to neuvedomujeme**. Nemusí ísť iba o generatívne nástroje. AI môže napríklad rozpoznávať obraz alebo hlas, odporúčať obsah, predpovedať výsledok, optimalizovať trasu alebo prispôsobovať obsah používateľovi. 
-
-<center><iframe width="860" height="540" src="1-2-1-activity-AI-based-tools-FR/story.html" frameborder="0" allowfullscreen></iframe></center>
-
-**Poznámka**: Táto aktivita neukladá žiadne odpovede ani osobné údaje.
