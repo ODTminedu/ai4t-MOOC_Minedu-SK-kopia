@@ -27,7 +27,7 @@ Hlavná postava _Guillaume_ si kladie otázky o umelej inteligencii a jej dôsle
 
 Video (3 min 4 s) si môžete pozrieť nižšie.
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/JGl1NwywfJ0?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/JSnFlZbb-CY?rel=0" title="Čo je umelá inteligencia? – video v angličtine" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
