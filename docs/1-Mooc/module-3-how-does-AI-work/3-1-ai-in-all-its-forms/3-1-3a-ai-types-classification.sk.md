@@ -20,7 +20,7 @@ Umelú inteligenciu možno rozdeliť do rôznych kategórií podľa jej schopnos
 
 **Pozrite si nasledujúcu schému, ktorá znázorňuje vzájomné vzťahy medzi vybranými typmi a oblasťami umelej inteligencie.** **Zamyslite sa:** Prečo je hlboké učenie súčasťou strojového učenia, ale nie každé strojové učenie využíva hlboké neurónové siete? 
 
-<center><iframe width="860" height="540" src="3-1-3a-activity-what-type-of-ai/3-1-3a-AI-types-relations-EN.html" frameborder="0" allowfullscreen></iframe></center>
+<img src="Activity-3-1-AI-types-SK.png" alt="">
 
 
 **Čo znázorňuje schéma?**
