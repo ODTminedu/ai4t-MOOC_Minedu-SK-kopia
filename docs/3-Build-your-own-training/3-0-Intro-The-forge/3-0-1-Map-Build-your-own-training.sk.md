@@ -19,8 +19,4 @@ Toto riešenie umožnilo spoluvytvárať, organizovať, spravovať, prekladať a
 
 Nasledujúca schéma znázorňuje postup vytvorenia vlastného kurzu v troch krokoch.
 
-<figure class="inline-image">
-    <img src="Images/3-0-Activateur-BYOT-map.png" alt="Activateur sur la carte BYOT.">
- 
-
-<center><iframe width="640" height="360" src="https://view.genial.ly/6548e0ab0579450011b6ab57" frameborder="0" allowfullscreen></iframe></center>
+<img src="Images/3-0-1-Vytvorte-si-vlastny-kurz.jpg" alt="">
