@@ -34,7 +34,7 @@ Kliknite na nasledujúci obrázok a pozrite si šablónu na analýzu AI vzdeláv
 
 <a href="Documents/AI4T-Template-Ready-to-use-SK.pdf" target="_blank"><figure>
   <img src="Images/AI4T-Template-Detective-visual-SK.png" alt="Šablóna na analýzu AI vzdelávacích zdrojov"/>
-</figure></a>`
+</figure></a>
 
 Hotovú šablónu pripravenú na použitie[^3] si môžete stiahnuť a využiť aj na analýzu AI vzdelávacích nástrojov a zdrojov, ktoré už používate.
 
