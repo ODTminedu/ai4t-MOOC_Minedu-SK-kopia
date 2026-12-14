@@ -27,7 +27,7 @@ type: video
 Pozrite si nasledujúce video (2 min 40 s)
 
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/xwLsx9i1QFE?rel=0&showinfo=0&cc_load_policy=1&hl=fr&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/Mg8lwfRMEbI?rel=0" title="Prechádzka svetom umelej inteligencie, 3. časť – video v angličtine" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
