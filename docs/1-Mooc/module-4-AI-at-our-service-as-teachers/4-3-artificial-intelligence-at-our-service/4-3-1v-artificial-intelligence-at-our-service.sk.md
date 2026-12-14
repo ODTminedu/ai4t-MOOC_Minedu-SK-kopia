@@ -35,7 +35,7 @@ Toto zistenie vedie _Guillauma_ a _asistenčnú linku_ k ukončeniu diskusie deb
 ## Umelá inteligencia v našich službách?  
 Pozrite si nasledujúce video _(4 min 36 s)_
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/b3ljE6erMkY?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/xRj9aOWoFmw?rel=0" title="Pracuje umelá inteligencia pre nás?" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
