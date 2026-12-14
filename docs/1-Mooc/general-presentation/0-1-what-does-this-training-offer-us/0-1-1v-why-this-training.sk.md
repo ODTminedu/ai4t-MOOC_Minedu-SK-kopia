@@ -30,8 +30,6 @@ V archívnom rozhovore Alain Thillay, jeden z iniciátorov projektu AI4T, pribli
 **Krátka prezentácia**  
 Pozrite si nasledujúce video (1 min 48 s).
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/mxEdo3xu3JY?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
-
 <center><iframe width="640" height="360" src="https://www.youtube.com/embed/e2mm6fxiBzg?rel=0" title="Krátka prezentácia v angličtine" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa: krátka prezentácia"
@@ -44,9 +42,6 @@ Pozrite si nasledujúce video (1 min 48 s).
 
 **Podrobná prezentácia**  
 Pozrite si nasledujúce video (6 min 57 s).
-
-
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/Db27sA7BeCk?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
 
 <center><iframe width="640" height="360" src="https://www.youtube.com/embed/m7d0RqIQcuI?rel=0" title="Podrobná prezentácia v angličtine" allowfullscreen></iframe></center>
 
