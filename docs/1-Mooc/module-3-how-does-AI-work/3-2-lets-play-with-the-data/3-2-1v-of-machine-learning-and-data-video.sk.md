@@ -41,7 +41,7 @@ Záverečná časť videa sa zaoberá vplyvom umelej inteligencie na životné p
 
 Pozrite si nasledujúce video (9 min 35 s).
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/XD6fvv7ldA8?rel=0&showinfo=0&cc_load_policy=1&hl=en&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/uAsFHF7mLfE?rel=0" title="Strojové učenie a údaje" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
