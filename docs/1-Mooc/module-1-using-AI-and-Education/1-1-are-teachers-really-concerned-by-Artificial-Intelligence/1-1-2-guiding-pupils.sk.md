@@ -26,7 +26,7 @@ type: video
 ## Video č. 2: Ako viesť žiakov k úspechu cez pozorovanie procesov učenia
 *Pozrite si nasledujúce video (3 min 10 s)*.
 
-<center><iframe width="640" height="360" src="https://www.youtube.com/embed/-lXaKpwzCSo?rel=0&showinfo=0&cc_load_policy=1&hl=fr&modestbranding=1" frameborder="0" allowfullscreen></iframe></center>
+<center><iframe width="640" height="360" src="https://www.youtube.com/embed/ESx1tF64iZk?rel=0" title="Prechádzka svetom umelej inteligencie, 2. časť – video v angličtine" allowfullscreen></iframe></center>
 
 ??? note "Slovenský prepis videa"
 
