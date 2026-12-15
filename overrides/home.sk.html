@@ -2,32 +2,33 @@
 {% block tabs %}
 {{ super() }}
 <section class="home-container">
-<div class="md-grid md-typeset">
-  <div class="home-hero">
-    <div class="home-hero-content">
-      <h1>AI4T : Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní</h1>
+  <div class="md-grid md-typeset">
+    <div class="home-hero">
+      <div class="home-hero-content">
+        <h1>AI4T : Objavujte a podporujte využívanie umelej inteligencie vo vzdelávaní</h1>
+      </div>
     </div>
   </div>
-</div>
 </section>
 <section class="home-embed">
   <div class="md-grid md-typeset">
     <div class="embed-yt">
       <iframe src="https://www.youtube.com/embed/WCVAcoFxjiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
+
+    <details class="note">
+      <summary>Slovenský prepis úvodného videa</summary>
+      <p><strong>Úvod</strong></p>
+      <p>Aplikácie a technológie umelej inteligencie sú dnes neoddeliteľnou súčasťou nášho každodenného života. Prenikajú aj do vzdelávania, napríklad v podobe automatického prekladu textu, rozhovoru so vzdelávacím chatbotom alebo automatického odporúčania vzdelávacích zdrojov.</p>
+      <p>Učiteľ sa preto môže pýtať: Aké miesto majú tieto nástroje v mojej výučbe a ako ju ovplyvňujú? Čo môže umelá inteligencia priniesť mojim žiakom? Ako môžu nástroje umelej inteligencie podporiť rozvoj vzdelávacieho systému?</p>
+      <p><strong>Cieľ kurzu</strong></p>
+      <p>Cieľom tohto otvoreného online kurzu je pomôcť učiteľom a celej vzdelávacej komunite nájsť odpovede na tieto otázky. Kurz približuje možnosti využitia umelej inteligencie vo vzdelávaní, vysvetľuje jej základy a obmedzenia, predstavuje rôzne typy umelej inteligencie a úlohu údajov. Venuje sa aj tomu, na čo si dať pozor pri používaní nástrojov umelej inteligencie vo vzdelávaní.</p>
+      <p>Kurz ponúka texty, videá, aktivity a kvízy. Pomáhajú pochopiť, ako tieto technológie fungujú, a informovane sa rozhodovať o ich využití vo vzdelávaní.</p>
+      <p><strong>O projekte AI4T</strong></p>
+      <p>Kurz vznikol pre učiteľov a vedenie škôl v rámci európskeho projektu Erasmus+ <em>Artificial Intelligence for and by Teachers</em> (Umelá inteligencia pre učiteľov a od učiteľov). Projekt spojil 17 partnerov: ministerstvá, univerzity a organizácie pôsobiace v oblasti vzdelávania a hodnotenia vo Francúzsku, Írsku, Taliansku, Luxembursku a Slovinsku.</p>
+      <p>Každý zdroj pôvodného kurzu je dostupný v piatich jazykoch a možno ho voľne použiť pri tvorbe vlastného vzdelávacieho programu. Zapojte sa do kurzu, spoznávajte umelú inteligenciu a vyskúšajte si ju, aby ste si vytvorili vlastný názor na možnosti jej využitia aj na výzvy, ktoré prináša do vzdelávania.</p>
+    </details>
   </div>
-  <details class="note">
-    <summary>Slovenský prepis úvodného videa</summary>
-    <p><strong>Úvod</strong></p>
-    <p>Aplikácie a technológie umelej inteligencie sú dnes neoddeliteľnou súčasťou nášho každodenného života. Prenikajú aj do vzdelávania, napríklad v podobe automatického prekladu textu, rozhovoru so vzdelávacím chatbotom alebo automatického odporúčania vzdelávacích zdrojov.</p>
-    <p>Učiteľ sa preto môže pýtať: Aké miesto majú tieto nástroje v mojej výučbe a ako ju ovplyvňujú? Čo môže umelá inteligencia priniesť mojim žiakom? Ako môžu nástroje umelej inteligencie podporiť rozvoj vzdelávacieho systému?</p>
-    <p><strong>Cieľ kurzu</strong></p>
-    <p>Cieľom tohto otvoreného online kurzu je pomôcť učiteľom a celej vzdelávacej komunite nájsť odpovede na tieto otázky. Kurz približuje možnosti využitia umelej inteligencie vo vzdelávaní, vysvetľuje jej základy a obmedzenia, predstavuje rôzne typy umelej inteligencie a úlohu údajov. Venuje sa aj tomu, na čo si dať pozor pri používaní nástrojov umelej inteligencie vo vzdelávaní.</p>
-    <p>Kurz ponúka texty, videá, aktivity a kvízy. Pomáhajú pochopiť, ako tieto technológie fungujú, a informovane sa rozhodovať o ich využití vo vzdelávaní.</p>
-    <p><strong>O projekte AI4T</strong></p>
-    <p>Kurz vznikol pre učiteľov a vedenie škôl v rámci európskeho projektu Erasmus+ <em>Artificial Intelligence for and by Teachers</em> (Umelá inteligencia pre učiteľov a od učiteľov). Projekt spojil 17 partnerov: ministerstvá, univerzity a organizácie pôsobiace v oblasti vzdelávania a hodnotenia vo Francúzsku, Írsku, Taliansku, Luxembursku a Slovinsku.</p>
-    <p>Každý zdroj pôvodného kurzu je dostupný v piatich jazykoch a možno ho voľne použiť pri tvorbe vlastného vzdelávacieho programu. Zapojte sa do kurzu, spoznávajte umelú inteligenciu a vyskúšajte si ju, aby ste si vytvorili vlastný názor na možnosti jej využitia aj na výzvy, ktoré prináša do vzdelávania.</p>
-  </details>  
 </section>
 {% if config.extra.parts %}
   {% for part in config.extra.parts %}
