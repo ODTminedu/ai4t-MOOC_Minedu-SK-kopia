@@ -21,7 +21,7 @@ Teraz, keď ste sa už oboznámili s prvou definíciou umelej inteligencie, poď
 **Prístup k aktivite**
 Kliknite na nasledujúci obrázok
 <figure>
-  <img src="Images/VisuelQUIZComputerstasksandthe5bigsareasinAI-SK.jpg" alt="Ilustrácia ku kvízu zameranému na definíciu AI"/>  
+  <img src="Images/VisuelQUIZComputerstasksandthe5bigsareasinAI-SK.png" alt="Ilustrácia ku kvízu zameranému na definíciu AI"/>  
 </figure>
 
 <center><iframe width="818" height="404" src="2-1-3-Quiz-definition-of-ai/2-1-3-Quiz-5-big-ideas-in-AI-sk.html" frameborder="0" allowfullscreen></iframe></center>
